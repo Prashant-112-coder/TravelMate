@@ -14,6 +14,8 @@ import Messages from "./pages/Messages";
 import TravellerProfile from "./pages/TravellerProfile";
 import Notifications from "./pages/Notifications";
 import Settings from "./pages/Settings";
+import AdminPanel from "./pages/AdminPanel";
+import ReportIssue from "./pages/ReportIssue";
 import ProtectedRoute from "./components/ProtectedRoute";
 import AppShell from "./components/AppShell";
 import { useAuth } from "./context/AuthContext";
@@ -42,6 +44,7 @@ export default function App() {
   return <Routes>
     <Route path="/" element={<Home/>}/>
     <Route path="/login" element={<Login/>}/>
+    <Route path="/admin/*" element={<AdminPanel/>}/>
     <Route path="/register" element={<Register/>}/>
     <Route path="/dashboard" element={<ShellPage><Dashboard/></ShellPage>}/>
     <Route path="/explore" element={<ShellPage><ExploreTrips/></ShellPage>}/>
@@ -57,6 +60,7 @@ export default function App() {
     <Route path="/traveller/:id" element={<ShellPage><TravellerProfile/></ShellPage>}/>
     <Route path="/profile" element={<ShellPage><Profile/></ShellPage>}/>
     <Route path="/settings" element={<ShellPage><Settings/></ShellPage>}/>
+    <Route path="/report" element={<ShellPage><ReportIssue/></ShellPage>}/>
     <Route path="*" element={<Navigate to="/" replace/>}/>
   </Routes>;
 }

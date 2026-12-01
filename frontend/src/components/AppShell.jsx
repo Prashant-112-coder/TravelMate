@@ -45,6 +45,7 @@ export default function AppShell({ children }){
     <NavLink to="/profile" className={({isActive})=>isActive?"active":""}><i>◉</i><span>Profile</span></NavLink>
     <NavLink to="/notifications" className={({isActive})=>isActive?"active":""}><i>♧</i><span>Notifications</span></NavLink>
     <NavLink to="/settings" className={({isActive})=>isActive?"active":""}><i>⚙</i><span>Settings</span></NavLink>
+    <NavLink to="/report" className={({isActive})=>isActive?"active":""}><i>⚑</i><span>Report an issue</span></NavLink>
    </nav>
    <div className="sidebar-bottom">
   <div className="sidebar-journey">

@@ -145,7 +145,7 @@ export default function Discover() {
                     : undefined
                 }
               >
-                <span className="compatibility">Matched</span>
+                <span className="compatibility">{compatibility}% match</span>
               </div>
 
               <div className="traveller-body">
